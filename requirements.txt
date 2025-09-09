@@ -1,0 +1,11 @@
+pandas
+scikit-learn
+matplotlib
+networkx
+tensorflow
+image
+ipython
+ipythonblocks
+ipywidgets
+jupyter
+cvxopt
