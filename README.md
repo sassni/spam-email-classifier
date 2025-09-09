@@ -15,10 +15,6 @@ A machine learning project to classify emails as **Spam** or **Not Spam** using 
 - Matplotlib, Seaborn
 - Google Colab
 
-## Results
-- Achieved **X% accuracy** with AUC-ROC score of **Y**
-- Visualized model performance with confusion matrix and ROC curve
-
 ## How to Run
 1. Clone the repo:
    ```bash
@@ -26,10 +22,9 @@ A machine learning project to classify emails as **Spam** or **Not Spam** using 
    cd spam-email-classifier
 
 2. Install dependencies:
+   ```bash
    pip install -r requirements.txt
 
-3. Run the notebook
+4. Run the notebook:
+   ```bash
    notebook/spam_classifier.ipynb
-
-
-
